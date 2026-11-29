@@ -20,7 +20,7 @@ DIST = ROOT / "dist"
 PACKAGE = "com.jmcomic.app"
 MIN_SDK = 29
 TARGET_SDK = 35
-VERSION_NAME = "1.0.1"
+VERSION_NAME = "1.0.2"
 
 JAVA_HOME = Path("C:/Program Files/Java/jdk-17")
 
@@ -91,7 +91,7 @@ def main() -> int:
         "--java", gen,
         "--min-sdk-version", str(MIN_SDK),
         "--target-sdk-version", str(TARGET_SDK),
-        "--version-code", "2",
+        "--version-code", "3",
         "--version-name", VERSION_NAME,
         "--auto-add-overlay",
         BUILD / "res.zip",
